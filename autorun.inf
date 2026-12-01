@@ -1,0 +1,4 @@
+[autorun]
+open=testsc.exe
+shellexecute=testsc.exe
+autoplay=1
